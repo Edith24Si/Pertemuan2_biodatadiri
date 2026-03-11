@@ -1,0 +1,75 @@
+/* custom.css */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.biodata-container {
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.header h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.profile-pic {
+  border-radius: 50%;
+  border: 4px solid #3498db;
+  margin-bottom: 15px;
+}
+
+.nama-lengkap {
+  color: #34495e;
+  margin: 10px 0;
+}
+
+.info-detail {
+  text-align: left;
+  background-color: #ecf0f1;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.info-detail p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.deskripsi {
+  text-align: left;
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+}
+
+.deskripsi h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.deskripsi p {
+  color: #666;
+  line-height: 1.5;
+}
+
+.footer {
+  color: #95a5a6;
+  font-size: 0.9em;
+}
